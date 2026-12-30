@@ -1,0 +1,81 @@
+
+/* COMMON CSS START */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 1140px;
+    margin: auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* COMMON CSS END */
+
+
+/* PASSWORD TOGGLER START */
+
+.passwordForm {
+    width: 350px;
+    max-width: 100%;
+    position: relative;
+}
+
+.passwordForm input {
+    width: 100%;
+    border: 1px solid #aaa;
+    border-radius: 15px;
+    padding: 15px 50px 15px 20px;
+    outline: none;
+}
+
+.passwordForm input:focus {
+    border: 1px solid dodgerblue;
+}
+
+.inputForm {
+    position: relative;
+}
+
+.passwordForm button {
+    border: none;
+    background: transparent;
+    position: absolute;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.passwordForm .error {
+    display: block;
+    color: red;
+    font-size: 14px;
+    margin: 8px 0 0 20px;
+}
+
+/* PASSWORD TOGGLER END */
